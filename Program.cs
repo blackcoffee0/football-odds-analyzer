@@ -1,0 +1,1 @@
+return MarginCalculator.Cli.App.Run(args);
